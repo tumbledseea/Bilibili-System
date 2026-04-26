@@ -1,0 +1,11 @@
+requests 
+pandas 
+pymysql 
+sqlalchemy 
+openpyxl 
+jieba 
+snownlp 
+matplotlib 
+wordcloud
+scikit-learn 
+pyldavis

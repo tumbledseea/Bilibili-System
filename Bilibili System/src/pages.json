@@ -1,0 +1,94 @@
+{
+	"pages": [ 
+		{
+			"path": "pages/login",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "Login"
+			}
+		},
+		{
+			"path": "pages/dashboard",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "B站舆情分析系统"
+			}
+		},
+		{
+			"path": "pages/register",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "Register"
+			}
+		},
+		{
+			"path": "pages/comment",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "评论分析"
+			}
+		},
+		{
+			"path": "pages/video",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "视频统计"
+			}
+		},
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "Bilibili Review"
+			}
+		},
+		{
+			"path": "pages/hottag",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "热门标签"
+			}
+		},
+		{
+			"path": "pages/sentistat",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "舆情统计"
+			}
+		},
+		{
+			"path": "pages/videoanalysis",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "视频分析"
+			}
+		},
+		{
+			"path": "pages/ipanalysis",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "IP分析"
+			}
+		},
+		{
+			"path": "pages/sentinsight",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "舆情洞察"
+			}
+		},
+		{
+			"path": "pages/lda",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "LDA分析"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "Bilibili Review",
+		"navigationBarBackgroundColor": "#1a472a",
+		"backgroundColor": "#F8F8F8"
+	}
+}

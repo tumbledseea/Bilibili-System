@@ -1,0 +1,35 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+node_modules/
+dist/
+unpackage/
+
+target/
+*.class
+
+.idea/
+.vscode/
+.history/
+**/.history/
+*.iml
+
+*.log
+.DS_Store
+Thumbs.db
+
+# Local runtime/data outputs
+spider/评论/
+spider/*.xlsx
+spider/*.csv
+Bilibili System/src/utils/评论/
+Bilibili System/src/utils/*.xlsx
+Bilibili System/src/utils/*.csv
+Bilibili System/src/utils/spider_*.py
+Bilibili System/src/utils/save_to_sql.py
+
+# Local secrets/config overrides
+.env
+*.local
